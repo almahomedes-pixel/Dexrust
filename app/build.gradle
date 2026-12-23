@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.nico.escritorio'
+  compileSdk 34
+  defaultConfig { applicationId 'com.nico.escritorio'; minSdk 29; targetSdk 34; versionCode 6; versionName '0.6' }
+}
